@@ -1,14 +1,14 @@
 {
   "watts_bar_lake": {
-    "elevation_ft": 737.26,
-    "last_updated": "2026-12-13T08:28:21Z",
+    "elevation_ft": 737.16,
+    "last_updated": "2026-12-14T00:03:59Z",
     "source_used": "https://www.wattsbar.info/Level/",
-    "source_timestamp": "2026-12-13T08:28:21Z"
+    "source_timestamp": "2026-12-14T00:03:59Z"
   },
   "fort_loudoun_lake": {
-    "elevation_ft": 808.68,
-    "last_updated": "2026-12-13T08:28:21Z",
+    "elevation_ft": 808.29,
+    "last_updated": "2026-12-14T00:03:59Z",
     "source_used": "https://www.fortloudoun.info/Level/",
-    "source_timestamp": "2026-12-13T08:28:21Z"
+    "source_timestamp": "2026-12-14T00:03:59Z"
   }
 }
